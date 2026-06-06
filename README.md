@@ -115,35 +115,6 @@ The model assigns a 0–100 risk score using four weighted components:
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Python 3.8+
-- Power BI Desktop (free, Windows)
-- Jupyter Notebook
-
-### Run the Notebooks
-
-```bash
-# Clone the repository
-git clone https://github.com/your-username/upi-fraud-pattern-analysis.git
-cd upi-fraud-pattern-analysis
-
-# Install dependencies
-pip install pandas numpy matplotlib seaborn openpyxl jupyter
-
-# Launch notebooks
-jupyter notebook notebooks/
-```
-
-Run `Data_Generation.ipynb` first to regenerate the raw dataset, then `EDA_Analysis.ipynb` for the full analysis pipeline.
-
-### Open the Dashboard
-
-Open `powerbi/UPI.pbix` in **Power BI Desktop**. The file references the cleaned Excel file at `excel/upi_transactions_clean.xlsx` — ensure the path is correct in Power BI's data source settings.
-
----
-
 ## 📸 Screenshots
 
 | Page | Preview |
@@ -159,7 +130,3 @@ Open `powerbi/UPI.pbix` in **Power BI Desktop**. The file references the cleaned
 ## 📄 License
 
 This project is for educational and portfolio purposes. The transaction dataset is synthetically generated and does not represent real individuals or accounts.
-
----
-
-*Built with Python · Power BI · Pandas | UPI Fraud Intelligence Platform · India*
