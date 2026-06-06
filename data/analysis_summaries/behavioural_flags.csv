@@ -1,0 +1,5 @@
+Feature,Fraud_Rate_When_True,Baseline_Rate,Lift
+is_new_receiver=1,2.3237228745312595,2.309,1.01
+device_change=1,100.0,2.309,43.31
+Both flags=1,100.0,2.309,43.31
+freq>5 in 24h,2.338888353723148,2.309,1.01

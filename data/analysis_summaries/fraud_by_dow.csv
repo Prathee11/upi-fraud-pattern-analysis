@@ -1,0 +1,8 @@
+day_of_week,Total,Fraud,Fraud_Rate_Pct,day_order
+Monday,14662,353,2.408,0
+Tuesday,14165,351,2.478,1
+Wednesday,14261,331,2.321,2
+Thursday,14383,326,2.267,3
+Friday,14215,325,2.286,4
+Saturday,14137,322,2.278,5
+Sunday,14177,301,2.123,6
